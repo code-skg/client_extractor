@@ -7,9 +7,10 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "node extracter.js"
   },
   "dependencies": {
+    "dotenv": "^17.3.1",
     "googleapis": "^171.4.0"
   }
 }
